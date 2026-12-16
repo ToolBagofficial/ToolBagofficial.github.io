@@ -104,3 +104,8 @@ footer {
 }
 
 footer a { color: var(--text2); }
+
+.toc ol { columns: 2; column-gap: 24px; }
+.toc li { break-inside: avoid; }
+.toc a { text-decoration: none; }
+section[id] { scroll-margin-top: 16px; }
